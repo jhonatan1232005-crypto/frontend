@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Primera Página Web - Front-End</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Mi Página Web</h1>
+<p>Actividad Front-End - HTML, CSS y JavaScript</p>
+</header>
+<nav>
+<button class="nav-btn active" data-seccion="inicio">Inicio</button>
+<button class="nav-btn" data-seccion="servicios">Servicios</button>
+<button class="nav-btn" data-seccion="contacto">Contacto</button>
+</nav>
+<main>
+<section id="inicio" class="seccion activa">
+<h2>Bienvenido</h2>
+<p>Esta es mi página creada siguiendo el tutorial de Front-End.</p>
+<p>Aprendí a usar etiquetas HTML, estilos CSS y funciones JavaScript.</p>
+<button onclick="saludar()">Haz clic aquí</button>
+<p id="mensaje"></p>
+</section>
+<section id="servicios" class="seccion">
+<h2>Servicios</h2>
+<ul>
+<li>Diseño de páginas web</li>
+<li>Estilos con CSS</li>
+<li>Interactividad con JavaScript</li>
+</ul>
+</section>
+<section id="contacto" class="seccion">
+<h2>Contacto</h2>
+<input type="text" id="nombre" placeholder="Tu nombre">
+<input type="email" id="correo" placeholder="Tu correo">
+<button onclick="enviar()">Enviar</button>
+<p id="respuesta"></p>
+</section>
+</main>
+<footer><p>Jonathan Bustos - Actividad Front-End - Profe Leonardo</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
